@@ -14,4 +14,16 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-### pins
+## `pins`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `body`        | string    | not null                       |
+| `creator_id`  | integer   | not null, indexed, foreign key |
+| `pinner_id`   | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* `creator_id` references `users`
+* `pinner_id` references `users`
+* index on `creator_id`
+* index on `pinner_id`
