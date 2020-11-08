@@ -1,4 +1,4 @@
-# ** MVP List**
+# MVP List
 ***
 Lynterest, a Pinterest clone, is an image sharing and social media application that allows users to discover, share, and save (pin) information using images in the form of pinboards. 
 
