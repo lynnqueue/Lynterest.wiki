@@ -4,6 +4,7 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
+| `age`             | integer   | not null                  |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | stirng    | not null, indexed, unique |
 | `password_digest` | stirng    | not null                  |
